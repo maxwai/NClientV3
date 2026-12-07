@@ -329,6 +329,7 @@
     <string name="status_column_count">Select status column count</string>
     <string name="status_viewer">Status viewer</string>
     <string name="title_hide_multitasking">Hide app content in multitasking</string>
+    <string name="summary_hide_multitasking">Blocks screenshots and screen recording while hiding app content in the multitasking preview</string>
     <string name="title">Title</string>
     <string name="download_date">Download date</string>
     <string name="page_count">Page count</string>
