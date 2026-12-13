@@ -52,6 +52,7 @@
         <SwitchPreferenceCompat
             android:defaultValue="true"
             android:key="@string/preference_key_hide_multitasking"
+            android:summary="@string/summary_hide_multitasking"
             android:title="@string/title_hide_multitasking"
             app:iconSpaceReserved="false" />
         <ListPreference
